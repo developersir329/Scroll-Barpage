@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.fixed {
+    background-image: url(https://www.w3schools.com/howto/img_parallax.jpg);
+    height: 800px;
+    width: 100vw;
+    background-size: cover;
+    background-position: center; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-attachment: fixed;
+   
+}
+.text-box{
+    font-size: 120%;
+    background-color: black;
+    padding: 10px 20px 10px 20px;
+    color: white;
+
+}
+.fixed::after{
+    content: "";
+    height: 100%;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.36);
+    position: absolute;
+  
+}
+.para-sect{
+    background-color: white;
+    height: 300px;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    h3{
+        font-size: 120%;
+        word-spacing: 10px;
+        text-transform: uppercase;
+        padding: 3.5% 0%;
+    }
+    p{
+        padding: 0% 6%;
+        line-height: 180%;
+        color: #919191;
+    }
+}
+@media screen and (max-width:803px) {
+     .para-sect{
+        height: 100vh;
+        p{
+          font-size: 14px;  
+        }
+        h3{
+            padding: 20px 0px;
+        }
+     }
+}
+.less-sect{
+    background-image: url(https://www.w3schools.com/howto/img_parallax2.jpg);
+    height: 400px;
+    width: 100vw;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-attachment: fixed;
+}
+.heding{
+    font-size: 22px;
+    word-spacing: 5px;
+    color: white;
+   
+}
+.less-sect::before{
+    content: "";
+    height: 100%;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.336);
+    position: absolute;
+}
+.black-box{
+    height: 200px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 200px;
+    word-spacing: 2px;
+}
+@media screen and (max-width:840px) {
+    .black-box{
+      text-align: center;
+      padding: 10px 15px;
+    }
+}
+.camera-img{
+    background-image: url(https://www.w3schools.com/howto/img_parallax3.jpg);
+    height: 400px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+   h1{
+    color: white;
+    font-size: 30px;
+   }
+}
+.white-box{
+      height: 200px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 200px;
+    word-spacing: 2px;
+
+}
+@media screen and (max-width:840px) {
+    .white-box{
+      text-align: center;
+      padding: 10px 15px;
+    }
+}
+
+.camera-img::after{
+    content: "";
+    height: 100%;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.336);
+    position: absolute;
+}
